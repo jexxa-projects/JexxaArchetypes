@@ -37,7 +37,7 @@
     <image.directory>${artifactId}</image.directory>
 
     <!-- version of dependencies -->
-    <jexxa.bom.version>10.0.0-RC3-SNAPSHOT</jexxa.bom.version>
+    <jexxa.bom.version>10.0.0</jexxa.bom.version>
     <addend.version>2.1.0</addend.version>
     <slf4j.simple.version>2.0.20</slf4j.simple.version>
 
@@ -46,7 +46,7 @@
     <netty.bom.version>4.2.20.Final</netty.bom.version>
 
     <!-- version of test dependencies -->
-    <awaitility.version>4.3.0</awaitility.version>
+    <awaitility.version>4.4.0</awaitility.version>
     <unirest.java.version>3.14.5</unirest.java.version>
 
     <!-- server-name used in mavens settings.xml to find to your repository credentials -->
@@ -72,10 +72,10 @@
     <maven.enforcer.plugin>3.7.0</maven.enforcer.plugin>
     <maven.javadoc.plugin>3.2.0</maven.javadoc.plugin>
     <maven.versions.plugin>2.25.3</maven.versions.plugin>
-    <maven.build.helper.version>3.8.0</maven.build.helper.version>
+    <maven.build.helper.version>3.9.0</maven.build.helper.version>
     <maven.jib.plugin>3.5.2</maven.jib.plugin>
     <maven.shade.plugin>3.6.2</maven.shade.plugin>
-    <maven.exec.plugin>3.7.0</maven.exec.plugin>
+    <maven.exec.plugin>3.8.0</maven.exec.plugin>
 
     <!-- command to start the application for integration tests -->
     <context.command.start>
