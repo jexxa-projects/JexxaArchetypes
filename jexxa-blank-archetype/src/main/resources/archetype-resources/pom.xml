@@ -43,7 +43,7 @@
 
     <activemq.artemis.client.version>2.57.0</activemq.artemis.client.version>
     <postgres.version>42.7.15</postgres.version>
-    <netty.bom.version>4.2.20.Final</netty.bom.version>
+    <netty.bom.version>4.2.21.Final</netty.bom.version>
 
     <!-- version of test dependencies -->
     <awaitility.version>4.4.0</awaitility.version>
