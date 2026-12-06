@@ -43,7 +43,7 @@
 
     <activemq.artemis.client.version>2.57.0</activemq.artemis.client.version>
     <postgres.version>42.7.15</postgres.version>
-    <netty.bom.version>4.2.20.Final</netty.bom.version>
+    <netty.bom.version>4.2.21.Final</netty.bom.version>
 
     <!-- version of test dependencies -->
     <awaitility.version>4.4.0</awaitility.version>
@@ -73,7 +73,7 @@
     <maven.javadoc.plugin>3.2.0</maven.javadoc.plugin>
     <maven.versions.plugin>2.25.3</maven.versions.plugin>
     <maven.build.helper.version>3.9.0</maven.build.helper.version>
-    <maven.jib.plugin>3.5.2</maven.jib.plugin>
+    <maven.jib.plugin>3.5.3</maven.jib.plugin>
     <maven.shade.plugin>3.6.2</maven.shade.plugin>
     <maven.exec.plugin>3.8.0</maven.exec.plugin>
 
