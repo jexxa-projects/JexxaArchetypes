@@ -46,7 +46,7 @@
     <netty.bom.version>4.2.22.Final</netty.bom.version>
 
     <!-- version of test dependencies -->
-    <awaitility.version>4.4.0</awaitility.version>
+    <awaitility.version>4.4.1</awaitility.version>
     <unirest.java.version>3.14.5</unirest.java.version>
 
     <!-- server-name used in mavens settings.xml to find to your repository credentials -->
