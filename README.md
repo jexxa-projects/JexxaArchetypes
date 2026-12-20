@@ -31,7 +31,8 @@ mvn -B archetype:generate \
   -DarchetypeArtifactId=jlegmed-blank-archetype \
   -DprojectName=JLegMedProject \
   -DgroupId=com.github.jlegmedproject \
-  -DgithubAccount=jexxa-projects
+  -DgithubAccount=jexxa-projects \
+  -DarchetypeVersion=6.0.2
 ```
 
 For `jexxa-blank-archetype` use:
@@ -41,7 +42,8 @@ mvn -B archetype:generate \
   -DarchetypeArtifactId=jexxa-blank-archetype \
   -DprojectName=JexxaProject \
   -DgroupId=com.github.jexxaproject \
-  -DgithubAccount=jexxa-projects
+  -DgithubAccount=jexxa-projects \
+  -DarchetypeVersion=6.0.2
 ```
 
 

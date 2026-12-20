@@ -8,6 +8,9 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      packages: write
 
     # Service containers to run with `runner-job`
     services: # Start services activeMQ and Postgres-DB
