@@ -24,6 +24,9 @@ This project provides the following Maven archetypes for a Jexxa or JLegMed appl
 For your own project please adjust at least parameters `projectName`, `groupId`, and `githubAccount`.
 Available parameters are described [below](#Description-of-available-Parameters).
 
+[!NOTE]
+Update -DarchetypeVersion=6.0.2 to the latest release version before executing the command.
+
 For `jlegmed-blank-archetype` use:
 ```bash 
 mvn -B archetype:generate \
