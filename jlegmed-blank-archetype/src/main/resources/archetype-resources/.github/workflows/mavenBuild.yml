@@ -19,7 +19,7 @@ jobs:
         ports:
           - "61616:61616"
           - "8161:8161"
-        environment:
+        env:
           ARTEMIS_USER: admin
           ARTEMIS_PASSWORD: admin
           AMQ_EXTRA_ARGS: --relax-jolokia
