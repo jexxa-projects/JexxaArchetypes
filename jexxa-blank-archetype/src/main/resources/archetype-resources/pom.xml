@@ -41,7 +41,7 @@
     <addend.version>2.1.0</addend.version>
     <slf4j.simple.version>2.0.20</slf4j.simple.version>
 
-    <activemq.artemis.client.version>2.57.0</activemq.artemis.client.version>
+    <activemq.artemis.client.version>2.58.0</activemq.artemis.client.version>
     <postgres.version>42.7.15</postgres.version>
     <netty.bom.version>4.2.22.Final</netty.bom.version>
 
